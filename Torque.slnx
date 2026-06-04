@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Sandbox/Sandbox.vcxproj" Id="3a198eba-1653-4799-94cf-fcdc674f4ea9" />
+  <Project Path="Torque/Torque.vcxproj" Id="5bb1ff7f-e285-402f-8db2-27dd5720355b" />
+</Solution>
